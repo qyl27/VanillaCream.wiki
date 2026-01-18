@@ -1,4 +1,1 @@
-Welcome to the VanillaCream wiki!
-
-- [Recipes](Recipes)
-- Misc
+VanillaCream is a Minecraft mod with something vanilla-styled.
