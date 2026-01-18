@@ -1,0 +1,12 @@
+## Craftable stones
+
+Why diorite can be crafted, but calcite not?
+
+<img width="600" height="264" alt="vanillacream_calcite" src="https://github.com/user-attachments/assets/92fd2bef-ec53-4d00-b863-6d77d02f991a" /><br/>
+<img width="600" height="264" alt="vanillacream_deepslate" src="https://github.com/user-attachments/assets/73c0f832-6c19-478d-9101-41aaf7b63765" /><br/>
+<img width="600" height="264" alt="vanillacream_tuff" src="https://github.com/user-attachments/assets/6502c9c9-c6de-4cbd-a4b8-7e458a960f07" /><br/>
+<img width="600" height="264" alt="vanillacream_blackstone" src="https://github.com/user-attachments/assets/e17bceba-9bd5-40b4-a515-9a347e96df9e" /><br/>
+
+## Baguette
+
+<img width="600" height="264" alt="vanillacream_baguette" src="https://github.com/user-attachments/assets/c1e41b04-6022-4a51-b400-57ebd1560a0d" /><br/>
