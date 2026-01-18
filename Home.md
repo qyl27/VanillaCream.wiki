@@ -1,4 +1,4 @@
 Welcome to the VanillaCream wiki!
 
-- Recipes
+- [Recipes](Recipes)
 - Misc
