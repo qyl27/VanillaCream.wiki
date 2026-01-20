@@ -1,6 +1,8 @@
 ## Won't grow animal
 
-Do you like a baby animal? Rename it to `Peter_Pan`, it will always shows as baby. Inspired by `First Drop 2026`.
+Do you like a baby animal? Rename it to `Peter_Pan`, it will always shows as baby. (Only avaliable to `#vanillacream:can_grow` entity types.)
+
+Inspired by `First Drop 2026`. 
 
 ## Lost flowers
 
