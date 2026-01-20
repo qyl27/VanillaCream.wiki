@@ -63,7 +63,7 @@
 
 ### `#vanillacream:has_rose`
 
-```
+```json
 {
   "values": [
     "minecraft:forest",
